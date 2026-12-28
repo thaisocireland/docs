@@ -30,6 +30,17 @@
   virtual bank (ไม่มีสำนักงานสาขา) เนื่องจากการติดตามการหลอกลวงทำได้ยาก
 - ถ้าสงสัยว่าย่านไหนในเมืองไหนเป็นอย่างไร ลองถามในกรุ๊ปได้ [https://www.facebook.com/groups/thaisocietyireland/](https://www.facebook.com/groups/thaisocietyireland/)
 
+## กฎหมายการเช่าที่เปลี่ยนแปลงตั้งแต่ 1 มีนาคม 2026
+
+- มีระบบควบคุมค่าเช่าทั่วประเทศ
+  โดยทั่วไปค่าเช่าจะขึ้นได้ไม่เกิน 2% ต่อปี หรือไม่เกินอัตราเงินเฟ้อ แล้วแต่ว่าอย่างไหนต่ำกว่า
+- สัญญาเช่าใหม่ที่เริ่มตั้งแต่ 1 มีนาคม 2026 มีรอบการเช่า 6 ปี
+  ซึ่งผู้ให้เช่าจะบอกเลิกสัญญาระหว่างรอบได้เฉพาะด้วยเหตุที่กฎหมายกำหนด
+- หอพักนักศึกษาอยู่ภายใต้การควบคุมค่าเช่าด้วย แต่มีกฎบางข้อที่แตกต่างออกไป
+  เช่น ผู้ให้เช่าปรับค่าเช่าตามราคาตลาดได้ทุก 3 ปี โดยเริ่มได้ครั้งแรกวันที่ 1 มีนาคม 2029
+- ดูรายละเอียดที่ [Residential Tenancies Board](https://rtb.ie/renting/rental-law-changes-from-1-march-2/)
+  และ [gov.ie](https://www.gov.ie/en/department-of-housing-local-government-and-heritage/publications/government-reforms-to-the-rental-sector-starting-1-march-2026)
+
 ## เว็บไซต์หาที่พักและเว็บไซต์สิทธิของผู้เช่าพักอาศัย
 
 - [Studenthouse.com](https://studenthouse.com/) - เว็บไซต์สำหรับหาที่พักนักศึกษาโดยเฉพาะ
@@ -38,5 +49,5 @@
 - [Hosting Power](https://hostingpower.ie) - เว็บไซต์หาบ้านแบบที่ไปพักอยู่กับเจ้าของบ้าน ถ้าอยู่แล้วไม่สะดวกใจ สามารถทำเรื่องขอย้ายได้
 - รายชื่อผู้ประกอบการหอพักนักศึกษาบางส่วน: [ISA](https://isaccommodation.com/), [Yugo](https://yugo.com/en-gb/global/ireland) (ชื่อเดิมคือ Uninest), [aparto](https://apartostudent.com/locations) - โปรดตรวจสอบกับสถานศึกษาก่อน เนื่องจากบางแห่งอาจเป็นคู่สัญญากับทางสถานศึกษาที่เราจะเข้าศึกษา และอาจให้สัญญาที่มีเงื่อนไขดีกว่า
 - [Residential Tenancies Board](https://www.rtb.ie/) - คณะกรรมการผู้เช่าพักอาศัย เป็นหน่วยงานอิสระของรัฐบาลไอร์แลนด์ มีหน้าที่รับลงทะเบียนผู้เช่าและผู้ให้เช่า ไกล่เกลี่ยข้อพิพาท และคุ้มครองผู้เช่า ผู้ให้เช่ามีหน้าที่ในการลงทะเบียนชื่อผู้เช่ากับ RTB
-- [Tenants’ rights and responsibilities](https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenants-rights-and-obligations/) - ข้อมูลจาก Citizens Information เกี่ยวกับสิทธิของผู้เช่า รวมถึงสิทธิในการขอคืนเครดิตภาษีจำนวน 500 ยูโรต่อปี
+- [Tenants’ rights and responsibilities](https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenants-rights-and-obligations/) - ข้อมูลจาก Citizens Information เกี่ยวกับสิทธิของผู้เช่า รวมถึงสิทธิในการขอเครดิตภาษีค่าเช่า (Rent Tax Credit) สูงสุด 1,150 ยูโรต่อปี (ปีภาษี 2027)
 - [Threshold](https://threshold.ie/) - องค์กรไม่แสวงกำไรที่ทำงานด้านสิทธิในที่อยู่อาศัย มีข้อมูลเกี่ยวกับสิทธิผู้เช่า

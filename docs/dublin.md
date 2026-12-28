@@ -61,7 +61,7 @@
 ![แผนที่การเดินทางในดับลิน](img/dublin-transport.png)
 
 - Luas คือรถราง
-- DART เป็นรถไฟดีเซลสัญจรที่ขนส่งคนเข้าและออกจากตัวเมือง (commuter train)
+- DART เป็น[รถไฟฟ้า](https://www.dartplus.ie/en-ie/faqs/fleet)สัญจรที่ขนส่งคนเข้าและออกจากตัวเมือง (commuter train)
   โดยวิ่งเลียบเมืองชายฝั่ง และเชื่อมต่อกับระบบรถไฟระหว่างเมืองของ Irish Rail
 - นอกจาก DART ยังมี commuter train ที่วิ่งไปเมืองที่อยู่เข้าไปฝั่งแผ่นดิน
   เช่น Parkwest, Kildare, Maynooth
