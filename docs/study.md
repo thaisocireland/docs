@@ -66,7 +66,7 @@
 
 สถาบันอุดมศึกษาอื่น ทั้งของรัฐและเอกชน เช่น
 
-- [Dundalk Institute of Technology](https://www.dkit.ie/) ([อยู่ระหว่างเปลี่ยนสถานะเป็นวิทยาลัยของ Queen's University Belfast](https://www.qub.ac.uk/News/Allnews/2026/DkITandQueensUniversityBelfastAdvanceStrategicPartnershipTowardsUniversityCollegeStatus.html) - โปรดตรวจสอบชื่อและสถานะล่าสุดกับสถาบัน)
+- [Dundalk Institute of Technology](https://www.dkit.ie/) ([อยู่ระหว่างเปลี่ยนสถานะเป็นวิทยาลัยของ Queen's University Belfast โดยจะใช้ชื่อใหม่ว่า Dundalk University College](https://www.dkit.ie/about/dkit-and-queens-university-strategic-partnership) - โปรดตรวจสอบชื่อและสถานะล่าสุดกับสถาบัน)
 - [Dún Laoghaire Institute of Art, Design and Technology (IADT)](https://iadt.ie/)
 - [National College of Art and Design (NCAD)](https://www.ncad.ie/) (เป็น recognised college ของ University College Dublin)
 - [The Lir National Academy of Dramatic Art](https://www.thelir.ie/) (เป็นส่วนหนึ่งของ Trinity College Dublin)

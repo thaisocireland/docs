@@ -14,13 +14,13 @@
   เป็นกิจการของ[กระทรวงยุติธรรม กิจการภายใน และการย้ายถิ่น (Department of Justice, Home Affairs and Migration)](https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/)
 - ผู้ถือหนังสือเดินทางไทย ที่มีวีซ่าท่องเที่ยวระยะสั้นของสหราชอาณาจักร (UK)
   [สามารถใช้วีซ่าดังกล่าวเดินทางเข้าไอร์แลนด์ได้](https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/#cdc9fd)
-  **จนถึงวันที่ 31 ธ.ค. 2026** ซึ่งเป็น[วันสิ้นสุดโครงการที่ประกาศไว้](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)
-    - **สำหรับการเดินทางตั้งแต่ 1 ม.ค. 2027** ให้ถือว่าต้องขอวีซ่าไอร์แลนด์แยกต่างหาก
+  **จนถึงวันที่ 31 มี.ค. 2027** ซึ่งเป็น[วันสิ้นสุดโครงการที่ประกาศไว้](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)
+    - **สำหรับการเดินทางตั้งแต่ 1 เม.ย. 2027** ให้ถือว่าต้องขอวีซ่าไอร์แลนด์แยกต่างหาก
       เว้นแต่ ISD จะประกาศขยายเวลาโครงการ - โปรดตรวจสอบที่[หน้าเว็บไซต์ของโครงการ](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)ก่อนเดินทาง
     - ผู้ใช้สิทธิตามโครงการนี้จะต้องเดินทางเข้า UK ก่อนจะเดินทางไปไอร์แลนด์
-    - จำนวนวันที่อยู่ในไอร์แลนด์ได้จะนับต่อเนื่องกับวันที่อยู่ใน UK ตามเงื่อนไขของ
+    - ในแต่ละครั้งจะอยู่ในไอร์แลนด์ได้ไม่เกิน 90 วัน หรือไม่เกินจำนวนวันที่เหลืออยู่ตามสิทธิพำนักใน UK
+      แล้วแต่ว่าระยะเวลาใดสั้นกว่า ตามเงื่อนไขของ
       [Short Stay Visa Waiver Programme](https://www.irishimmigration.ie/coming-to-visit-ireland/frequently-asked-questions/#525dd68e3304f4c63)
-      และทั้งหมดจะต้องน้อยกว่า 90 วัน
         - เช่นถ้าวีซ่าอนุญาตให้อยู่ใน UK ได้คราวละ 180 วัน และอยู่ UK ไปแล้ว 150 วัน ก็จะอยู่ในไอร์แลนด์ได้ไม่เกิน 30 วัน
         - หรือถ้าวีซ่าอนุญาตให้อยู่ใน UK ได้คราวละ 180 วัน และอยู่ UK ไปแล้ว 10 วัน ก็จะอยู่ในไอร์แลนด์ได้ไม่เกิน 90 วัน
 - วีซ่า/ใบอนุญาตพำนักของไอร์แลนด์ใช้เดินทางเข้าสหราชอาณาจักรไม่ได้
