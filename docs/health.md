@@ -50,12 +50,13 @@
     - ถ้าซื้อโดยไม่มีใบสั่งแพทย์ ในร้านที่ไม่ใช่ร้านขายยา (เช่น ซูเปอร์มาร์เก็ต)
       ซื้อได้คราวละไม่เกิน 12 เม็ด
 - ยาแก้ปวด กลุ่ม Mefenamic acid (ในไทยเช่น พอนสแตน)
-  [ต้องใช้ใบสั่งยา](https://www.hpra.ie/homepage/medicines/medicines-information/find-a-medicine/results/item?pano=PA22643/001/001&t=Ponstan%20250%20mg%20Capsules)
+  [ต้องใช้ใบสั่งยา](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/25241)
 - ยาแก้อักเสบ กลุ่ม Amoxicillin
-  [ต้องใช้ใบสั่งยา](https://www.hpra.ie/homepage/medicines/medicines-information/find-a-medicine/results/item?pano=PA0711/162/002&t=Amoclav%20250mg/125mg%20Film-coated%20Tablets)
+  [ต้องใช้ใบสั่งยา](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/15319)
 - ยาบรรเทาอาการปวดและอาการอักเสบ กลุ่ม Diclofenac (ในไทยเช่น โวลทาเรน)
-  ทั้งแบบกินและแบบทา
-  [ต้องใช้ใบสั่งยา](https://www.hpra.ie/homepage/medicines/medicines-information/find-a-medicine/results/item?pano=PA2256/001/005&t=Difene%201%%20w/w%20Gel)
+    - แบบกิน ต้องใช้ใบสั่งยา
+    - แบบทา ขึ้นอยู่กับยี่ห้อ เช่น Voltarol Emulgel 1% [ไม่ต้องใช้ใบสั่งยา](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/19609)
+      แต่ Difene 1% [ต้องใช้ใบสั่งยา](https://www.hpra.ie/find-a-medicine/for-human-use/authorised-medicines/details/25710)
 - ยาคุมกำเนิด ต้องใช้ใบสั่งยาเช่นกัน
     - ยกเว้นยาคุมกำเนิดฉุกเฉิน ที่ซื้อ over-the-counter ได้ (ดูเพิ่มเติมเกี่ยวกับ[สุขภาวะทางเพศ](#sexual-health))
 
@@ -106,7 +107,7 @@ Find a medicine <https://www.hpra.ie>
 
 HSE จัดทำเว็บไซต์ข้อมูลเฉพาะทางสำหรับสุขภาวะทางเพศต่ละประเด็นดังนี้
 
-- [sexualwellbeing.ie](https://www.sexualwellbeing.ie/) โดย HSE Sexual Health and Crisis Pregnancy Programme
+- [HSE Sexual Wellbeing](https://www2.hse.ie/living-well/sexual-wellbeing/) โดย HSE Sexual Health and Crisis Pregnancy Programme
 - [man2man.ie](https://man2man.ie/) โดย Gay Health Network ร่วมกับ HSE
 
 ผู้หญิงอายุ 25-65 ปี ทุกคนที่อยู่ในไอร์แลนด์ สามารถเข้าตรวจคัดกรองมะเร็งปากมดลูกได้ฟรี
@@ -114,6 +115,7 @@ HSE จัดทำเว็บไซต์ข้อมูลเฉพาะท�
 ([จองคิวที่เว็บไซต์ CervicalCheck ของ HSE](https://www2.hse.ie/conditions/cervical-screening/))
 
 ผู้หญิงอายุ 17-35 ปี สามารถรับยาคุมกำเนิดได้ฟรีจาก GP
+(งบประมาณปี 2027 [ประกาศขยายอายุถึง 37 ปี](https://www.citizensinformation.ie/en/health/health-services/reproductive-health/contraception/) แต่ยังไม่พบวันที่เริ่มใช้)
 
 ผู้หญิงทุกคนที่มี medical card สามารถรับยาคุมกำเนิดและยาคุมกำเนิดฉุกเฉินได้ฟรี
-([ดูเกณฑ์](https://www.citizensinformation.ie/en/health/health-services/reproductive_health/contraception/))
+([ดูเกณฑ์](https://www.citizensinformation.ie/en/health/health-services/reproductive-health/contraception/))

@@ -10,10 +10,16 @@
 - สำหรับการเรียนในโรงเรียนภาษาอังกฤษ การจะขอใบอนุญาตพำนักได้
   โรงเรียนภาษาอังกฤษจะต้องได้รับรองจาก
   [Accreditation and Co-ordination of English Language Services (ACELS)](https://www.acels.ie)
-    - ปี 2024 เป็นช่วงเปลี่ยนผ่านไปสู่ระบบการรับรองคุณภาพแบบใหม่ที่ชื่อว่า
-      [International Education Mark (IEM)](https://www.qqi.ie/what-we-do/quality-assurance-of-education-and-training/what-is-the-international-education-mark)
-      หลังจากปีนี้ โรงเรียนภาษาอังกฤษที่จะรับนักเรียนจากนอกเขตเศรษฐกิจยุโรป (เช่นจากประเทศไทย)
-      จะต้องมีตรา IEM
+- ทั้ง ILEP และ ACELS กำลังถูกแทนที่ด้วยเครื่องหมายรับรองคุณภาพ
+  [TrustEd Ireland](https://www.qqi.ie/what-we-do/quality-assurance-of-education-and-training/what-is-trusted-ireland)
+  (International Education Mark) ซึ่งดูแลโดย QQI
+    - โรงเรียนสอนภาษาอังกฤษ[กลุ่มแรกได้รับเครื่องหมายนี้เมื่อเดือนสิงหาคม 2026](https://www.qqi.ie/news/qqi-announces-the-first-english-language-education-providers-authorised-to-use-trusted-ireland)
+    - เดิม ILEP มีกำหนดสิ้นสุดในสิ้นปี 2026 แต่ ISD [ประกาศเมื่อ 18 ธ.ค. 2026 ขยายเวลาถึง 31 มี.ค. 2027](https://www.irishimmigration.ie/category/updates-and-announcements/)
+      สำหรับสถานศึกษาที่ยังรอผลการพิจารณาคำขอ TrustEd Ireland
+    - หลังจาก ILEP สิ้นสุดลง เฉพาะสถานศึกษาที่ได้รับเครื่องหมาย TrustEd Ireland เท่านั้น
+      ที่จะรับนักเรียนจากนอกเขตเศรษฐกิจยุโรปในหลักสูตรที่เกี่ยวข้องได้
+    - ก่อนสมัครหรือจ่ายเงิน ให้ตรวจสอบกับ QQI และ [Immigration Service Delivery](https://www.irishimmigration.ie/coming-to-study-in-ireland/)
+      ว่าสถานศึกษาและหลักสูตรนั้นใช้ขอใบอนุญาตพำนักได้
 
 ## NFQ
 
@@ -41,7 +47,7 @@
 
 ## รายชื่อสถาบันอุดมศึกษา
 
-มหาวิทยาลัยทั้งหมดในไอร์แลนด์เป็นมหาวิทยาลัยรัฐ
+มหาวิทยาลัยเกือบทั้งหมดในไอร์แลนด์เป็นมหาวิทยาลัยรัฐ ยกเว้น University of Medicine and Health Sciences (RCSI) ซึ่งเป็น[มหาวิทยาลัยอิสระที่ไม่แสวงกำไร](https://www.rcsi.com/careers/why-rcsi)
 
 - [Atlantic Technological University](https://www.atu.ie/) (ในเมือง Galway-Mayo, Sligo และ Letterkenny)
 - [Dublin City University](https://www.dcu.ie/)
@@ -60,7 +66,7 @@
 
 สถาบันอุดมศึกษาอื่น ทั้งของรัฐและเอกชน เช่น
 
-- [Dundalk Institute of Technology](https://www.dkit.ie/)
+- [Dundalk Institute of Technology](https://www.dkit.ie/) ([อยู่ระหว่างเปลี่ยนสถานะเป็นวิทยาลัยของ Queen's University Belfast โดยจะใช้ชื่อใหม่ว่า Dundalk University College](https://www.dkit.ie/about/dkit-and-queens-university-strategic-partnership) - โปรดตรวจสอบชื่อและสถานะล่าสุดกับสถาบัน)
 - [Dún Laoghaire Institute of Art, Design and Technology (IADT)](https://iadt.ie/)
 - [National College of Art and Design (NCAD)](https://www.ncad.ie/) (เป็น recognised college ของ University College Dublin)
 - [The Lir National Academy of Dramatic Art](https://www.thelir.ie/) (เป็นส่วนหนึ่งของ Trinity College Dublin)
@@ -79,8 +85,9 @@
 ### เฉพาะไอร์แลนด์
 
 - **[Government of Ireland – International Education Scholarships](https://hea.ie/policy/internationalisation/goi-ies/)**
-- **[Irish Research Council](https://www.educationinireland.com/en/)**
-- **[Science Foundation Ireland](https://www.sfi.ie/)**
+- **[Taighde Éireann – Research Ireland](https://www.researchireland.ie/)**
+    - ตั้งขึ้นเมื่อ 1 ส.ค. 2024 จากการรวม Irish Research Council (IRC) และ Science Foundation Ireland (SFI)
+    - มีทุนระดับบัณฑิตศึกษา [Government of Ireland Postgraduate Scholarship](https://www.researchireland.ie/funding/government-ireland-postgraduate/)
 - ทุนการศึกษา University College Dublin ร่วมกับ [มูลนิธิเทคโนโลยีสารสนเทศตามพระราชดำริสมเด็จพระเทพรัตนราชสุดา ฯ สยามบรมราชกุมารี](https://www.princess-it.org/scholarship/ucd/) (เฉพาะคนไทย)
 - **[CareersPortal Scholarship Explorer](https://careersportal.ie/scholarships/)**
     - รวมทุนการศึกษา และส่วนลดค่าเล่าเรียน เน้นหลักสูตรวิชาชีพ

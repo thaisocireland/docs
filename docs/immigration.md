@@ -11,13 +11,16 @@
   เพื่อให้อยู่ต่อได้หลัง 90 วัน
     - IRP มีอายุประมาณ 1 ปี เมื่อหมดอายุแล้วสามารถขอต่ออายุได้
 - การให้อนุญาตเข้าเมืองและการให้อนุญาตพำนักในไอร์แลนด์
-  เป็นกิจการของ[กระทรวงยุติธรรมและความเท่าเทียม (Department of Justice and Equality)](https://www.gov.ie/en/policy-information/c8b4e-immigration/)
+  เป็นกิจการของ[กระทรวงยุติธรรม กิจการภายใน และการย้ายถิ่น (Department of Justice, Home Affairs and Migration)](https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/)
 - ผู้ถือหนังสือเดินทางไทย ที่มีวีซ่าท่องเที่ยวระยะสั้นของสหราชอาณาจักร (UK)
-  [สามารถใช้วีซ่าดังกล่าวเดินทางเข้าไอร์แลนด์ได้](https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/#cdc9fd) -
-  แต่จะต้องเดินทางเข้า UK ก่อนจะเดินทางไปไอร์แลนด์
-    - จำนวนวันที่อยู่ในไอร์แลนด์ได้จะนับต่อเนื่องกับวันที่อยู่ใน UK ตามเงื่อนไขของ
+  [สามารถใช้วีซ่าดังกล่าวเดินทางเข้าไอร์แลนด์ได้](https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/#cdc9fd)
+  **จนถึงวันที่ 31 มี.ค. 2027** ซึ่งเป็น[วันสิ้นสุดโครงการที่ประกาศไว้](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)
+    - **สำหรับการเดินทางตั้งแต่ 1 เม.ย. 2027** ให้ถือว่าต้องขอวีซ่าไอร์แลนด์แยกต่างหาก
+      เว้นแต่ ISD จะประกาศขยายเวลาโครงการ - โปรดตรวจสอบที่[หน้าเว็บไซต์ของโครงการ](https://www.irishimmigration.ie/coming-to-visit-ireland/short-stay-visa-waiver-programme/)ก่อนเดินทาง
+    - ผู้ใช้สิทธิตามโครงการนี้จะต้องเดินทางเข้า UK ก่อนจะเดินทางไปไอร์แลนด์
+    - ในแต่ละครั้งจะอยู่ในไอร์แลนด์ได้ไม่เกิน 90 วัน หรือไม่เกินจำนวนวันที่เหลืออยู่ตามสิทธิพำนักใน UK
+      แล้วแต่ว่าระยะเวลาใดสั้นกว่า ตามเงื่อนไขของ
       [Short Stay Visa Waiver Programme](https://www.irishimmigration.ie/coming-to-visit-ireland/frequently-asked-questions/#525dd68e3304f4c63)
-      และทั้งหมดจะต้องน้อยกว่า 90 วัน
         - เช่นถ้าวีซ่าอนุญาตให้อยู่ใน UK ได้คราวละ 180 วัน และอยู่ UK ไปแล้ว 150 วัน ก็จะอยู่ในไอร์แลนด์ได้ไม่เกิน 30 วัน
         - หรือถ้าวีซ่าอนุญาตให้อยู่ใน UK ได้คราวละ 180 วัน และอยู่ UK ไปแล้ว 10 วัน ก็จะอยู่ในไอร์แลนด์ได้ไม่เกิน 90 วัน
 - วีซ่า/ใบอนุญาตพำนักของไอร์แลนด์ใช้เดินทางเข้าสหราชอาณาจักรไม่ได้
@@ -37,30 +40,22 @@
 - ทุกเรื่องเกี่ยวกับใบอนุญาตเข้าเมือง หาได้ในเว็บไซต์ <https://www.irishimmigration.ie>
 - ในการทำ IRP ครั้งแรก
   ผู้ดำเนินการจะต้องเดินทางมายังประเทศไอร์แลนด์และผ่านด่านตรวจเข้าเมืองเป็นที่เรียบร้อย
-- วิธีการจองนัดหมาย ขึ้นอยู่กับเมืองที่อยู่
-
-### อาศัยใน Dublin, Kildare, Meath, Wicklow, Cork หรือ Limerick
-
-- ผู้ดำเนินการจองนัดหมาย ต้องมีซิมการ์ดหมายเลขโทรศัพท์ของไอร์แลนด์
-  โดยใช้หมายเลขดังกล่าวโทรไปที่หมายเลข 1800 800 630 (โทรฟรี)
-- ควรจองคิวให้เร็วที่สุด ทันทีที่มาถึง เนื่องจากคิวเต็มเร็วมาก
-- ข้อมูลที่ต้องเตรียมคือ ชื่อ-นามสกุลภาษาอังกฤษ วันเดือนปีเกิด
-  และที่อยู่อีเมลที่จะใช้ในการติดต่อและรับอีเมลรับรองการจองคิว
-  โดยต้องสะกดแต่ละตัวอักษรให้เจ้าหน้าที่ฟัง
-    - แนะนำให้เปิดตาราง [NATO Phonetic Alphabet](img/faa-nato-phonetic.png)
-      เอาไว้ เพื่อการสื่อสารที่ชัดเจน
-    - อย่าลืมตรวจสอบตัวสะกดทุกอย่างอีกรอบ
+- [ตั้งแต่วันที่ 13 ม.ค. 2025](https://www.garda.ie/en/about-us/organised-serious-crime/immigration-gnib-/) การทำ IRP ครั้งแรกของผู้พำนักทุกเมืองทั่วประเทศ
+  ดำเนินการโดย Immigration Service Delivery (ISD) ที่สำนักงาน Burgh Quay ในดับลินเพียงแห่งเดียว
+  (ไม่ได้ทำที่สถานีตำรวจ Garda ในแต่ละเมืองแล้ว)
+- ต้องจองนัดหมายออนไลน์ผ่าน [ISD Customer Portal](https://portal.irishimmigration.ie/en/)
+    - ผู้มีอายุ 16 ปีขึ้นไปต้องสร้างบัญชีของตัวเอง ด้วยอีเมลของตัวเอง
+    - สร้างบัญชีล่วงหน้าได้ตั้งแต่ก่อนเดินทาง และเมื่อมาถึงไอร์แลนด์แล้วจึงเข้าระบบเพื่อจองนัดหมาย
+    - การเข้าระบบต้องใช้แอปยืนยันตัวตน (authenticator app) ของ Microsoft หรือ Google
+- ควรจองคิวให้เร็วที่สุด ทันทีที่มาถึง โดยทั่วไปจะได้คิวภายใน 2-3 สัปดาห์
 - เมื่อถึงวันนัดผู้ดำเนินการจะต้องเดินทางไปยัง
   [Registration Office in Burgh Quay, Dublin](https://maps.app.goo.gl/cjaSh5TFaTfmNtLx7)
-  พร้อมหนังสือเดินทางเล่มจริง และที่อยู่สำหรับจัดส่งบัตร IRP ทางไปรษณีย์
+  พร้อมหนังสือเดินทางเล่มจริง ที่อยู่สำหรับจัดส่งบัตร IRP ทางไปรษณีย์
+  และ[เอกสารตามประเภทการพำนัก](https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/required-documents/)
   และต้องชำระค่าดำเนินการเป็นเงิน €300
-- ทราเวลการ์ดบางธนาคารของไทยอาจใช้ชำระไม่ได้ แต่สามารถชำระด้วยเงินสดหรือบัตรเครดิตอื่นๆ
-- ดูข้อมูลที่ [How to register your immigration permission for the first time - Information on registering if living in Dublin, Kildare, Meath, Wicklow, Cork or Limerick](https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-if-living-in-dublin-kildare-meath-wicklow-cork-and-limerick/)
-
-### อาศัยนอก Dublin, Kildare, Meath, Wicklow, Cork หรือ Limerick
-
-- จองนัดหมายกับสถานีตำรวจ (Garda) ของเมืองนั้นๆ
-- ดูข้อมูลที่ [How to register your immigration permission for the first time - Information on registering if living outside of Dublin, Kildare, Meath, Wicklow, Cork or Limerick](https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/information-on-registering-if-living-outside-of-dublin-kildare-meath-wicklow-cork-and-limerick/)
+- ทราเวลการ์ดบางธนาคารของไทยอาจใช้ชำระไม่ได้ ควรเตรียมบัตรอื่นสำรองไว้
+- ดูข้อมูลที่ [Registration of non-EEA nationals in Ireland](https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/rights-of-residence-in-ireland/registration-of-non-eea-nationals-in-ireland/)
+  โดย Citizens Information และ [How to register your immigration permission for the first time](https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-register-your-immigration-permission-for-the-first-time/) โดย ISD
 
 ## การต่ออายุใบอนุญาตพำนัก (IRP)
 
@@ -74,5 +69,5 @@
 ## เว็บไซต์ข้อมูลเพิ่มเติมเกี่ยวกับใบอนุญาตเข้าเมืองและใบอนุญาตพำนัก
 
 - **[ข้อมูลเกี่ยวกับการเข้าเมืองเพื่อไปศึกษาที่ไอร์แลนด์](https://www.irishimmigration.ie/coming-to-study-in-ireland/)** และ **[คำถามที่พบบ่อย](https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/)** สำหรับนักศึกษานานาชาติ จาก Department of Justice
-    - **[Interim List of Eligible Programmes (ILEP)](https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/)** รายชื่อหลักสูตรภาษาอังกฤษ หลักสูตรอบรมวิชาชีพ หลักสูตรปูพื้นฐานเพื่อเข้ามหาวิทยาลัย และหลักสูตรมหาวิทยาลัย ที่ทางกระทรวงยุติธรรมรับรอง (การขอใบอนุญาตเข้าเมืองเพื่อเดินทางไปศึกษา จะต้องเป็นการเข้าเรียนในหลักสูตรตามรายชื่อ ILEP นี้เท่านั้น)
+    - **[Interim List of Eligible Programmes (ILEP)](https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/a-third-level-course-or-a-language-course/)** รายชื่อหลักสูตรภาษาอังกฤษ หลักสูตรอบรมวิชาชีพ หลักสูตรปูพื้นฐานเพื่อเข้ามหาวิทยาลัย และหลักสูตรมหาวิทยาลัย ที่ทางกระทรวงยุติธรรมรับรอง (การขอใบอนุญาตเข้าเมืองเพื่อเดินทางไปศึกษา จะต้องเป็นการเข้าเรียนในหลักสูตรตามรายชื่อ ILEP นี้เท่านั้น - ILEP กำลังจะถูกแทนที่ด้วยระบบ TrustEd Ireland [ดูเพิ่มเติม](./study.md))
 - **[ข้อมูลเกี่ยวกับการเข้าเมืองสำหรับนักศึกษานานาชาติ (Non-EU)](https://www.immigrantcouncil.ie/rights/international-students)** โดย Immigrant Council of Ireland
